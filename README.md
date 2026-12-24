@@ -8,7 +8,10 @@
 
 特别感谢 **[@shaun071212-cell](https://github.com/shaun071212-cell)（骑九号的沈）** 开发并开源 NTM 动态主题制作工具，感谢 **[@ampm801031-ux](https://github.com/ampm801031-ux)** 分享 MiOS 仪表固件和 miosflasher 刷写软件。
 [README.md](https://github.com/user-attachments/files/36792654/README.md)
-# 小鸟游六花 · 邪王真眼 R30
+# 小鸟游六花 · 邪王真眼 
+
+![Uploading final-grid.png…]()
+
 
 为 MiOS 仪表制作的《中二病也要谈恋爱！》同人动态主题。
 
