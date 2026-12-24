@@ -10,7 +10,8 @@
 [README.md](https://github.com/user-attachments/files/36792654/README.md)
 # 小鸟游六花 · 邪王真眼 
 
-![Uploading final-grid.png…]()
+<img width="854" height="720" alt="final-grid" src="https://github.com/user-attachments/assets/34875cf7-11da-4cc1-bb09-51c6b4f2f5cf" />
+
 
 
 为 MiOS 仪表制作的《中二病也要谈恋爱！》同人动态主题。
