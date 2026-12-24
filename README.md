@@ -12,6 +12,7 @@
 
 <img width="854" height="720" alt="final-grid" src="https://github.com/user-attachments/assets/34875cf7-11da-4cc1-bb09-51c6b4f2f5cf" />
 
+<img width="854" height="480" alt="look8 8" src="https://github.com/user-attachments/assets/380faf84-6e1f-476a-bfcd-4b40586bf558" />
 
 
 为 MiOS 仪表制作的《中二病也要谈恋爱！》同人动态主题。
@@ -30,6 +31,8 @@
 | 车速低于 55 km/h，且氮气信号已解除 | 金光收拢，画面回到蓝紫色巡航界面 |
 
 车速触发只改变仪表画面，不会开启氮气或改变车辆动力。
+
+
 
 ## 日常骑行与充电
 
